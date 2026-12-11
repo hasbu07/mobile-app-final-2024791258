@@ -1,14 +1,14 @@
-# Recipe Explorer – Flutter Final Project
+# Foodie – Flutter Final Project
 
 ## Student Information
 - **Name:** Khatun Hasbun
 - **Student ID:** 2024791258
-- **App Name:** Recipe Explorer
+- **App Name:** Foodie
 - **Framework:** Flutter
 - **Flutter Version:** 3.47.3
 
 ## Project Description
-Recipe Explorer is a Flutter mobile application that allows users to browse recipes by category, search for meals, view recipe details, and save their favorite meals.
+Foodie is a Flutter mobile application that allows users to browse recipes by category, search for meals, view recipe details, and save their favorite meals.
 
 Recipe data is retrieved from TheMealDB API.
 
