@@ -1,3 +1,4 @@
+
 import 'package:flutter/material.dart';
 
 import '../models/meal.dart';
@@ -90,19 +91,59 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
                 )
 
               : favoriteMeals.isEmpty
-                  ? const Center(
-                      child: Column(
-                        mainAxisAlignment: MainAxisAlignment.center,
-                        children: [
-                          Icon(
-                            Icons.favorite_border,
-                            size: 65,
-                            color: Colors.grey,
-                          ),
-                          SizedBox(height: 12),
-                          Text('No favorite recipes yet!'),
-                          Text('Add recipes using the heart button.'),
-                        ],
+                  ? Center(
+                      child: Padding(
+                        padding: const EdgeInsets.all(24),
+                        child: Column(
+                          mainAxisAlignment: MainAxisAlignment.center,
+                          mainAxisSize: MainAxisSize.min,
+                          children: [
+                            CircleAvatar(
+                              radius: 55,
+                              backgroundColor:
+                                  Colors.red.withOpacity(0.1),
+                              child: const Icon(
+                                Icons.restaurant_menu,
+                                size: 60,
+                                color: Color.fromARGB(
+                                    255, 175, 73, 73),
+                              ),
+                            ),
+
+                            const SizedBox(height: 24),
+
+                            const Text(
+                              'Your Favorites Are Waiting!',
+                              textAlign: TextAlign.center,
+                              style: TextStyle(
+                                fontSize: 21,
+                                fontWeight: FontWeight.bold,
+                              ),
+                            ),
+
+                            const SizedBox(height: 12),
+
+                            Text(
+                              'You haven’t saved any recipes yet.\n'
+                              'Explore delicious meals and tap the '
+                              'heart button to save your favorites!',
+                              textAlign: TextAlign.center,
+                              style: TextStyle(
+                                fontSize: 14,
+                                color: Colors.grey[600],
+                                height: 1.6,
+                              ),
+                            ),
+
+                            const SizedBox(height: 20),
+
+                            const Icon(
+                              Icons.favorite,
+                              color: Colors.red,
+                              size: 28,
+                            ),
+                          ],
+                        ),
                       ),
                     )
 
@@ -111,21 +152,23 @@ class _FavoritesScreenState extends State<FavoritesScreen> {
                       child: ListView.builder(
                         padding: const EdgeInsets.all(12),
                         itemCount: favoriteMeals.length,
-
                         itemBuilder: (context, index) {
                           final meal = favoriteMeals[index];
 
                           return Card(
-                            margin: const EdgeInsets.only(bottom: 12),
+                            margin:
+                                const EdgeInsets.only(bottom: 12),
                             child: ListTile(
-                              contentPadding: const EdgeInsets.all(8),
+                              contentPadding:
+                                  const EdgeInsets.all(8),
 
                               leading: Image.network(
                                 meal.image,
                                 width: 75,
                                 height: 75,
                                 fit: BoxFit.cover,
-                                errorBuilder: (context, error, stackTrace) {
+                                errorBuilder:
+                                    (context, error, stackTrace) {
                                   return const Icon(
                                     Icons.restaurant,
                                     size: 40,
