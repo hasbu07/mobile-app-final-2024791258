@@ -1,17 +1,53 @@
-# recipe_786
+# Recipe Explorer – Flutter Final Project
 
-A new Flutter project.
+## Student Information
+- **Name:** Khatun Hasbun
+- **Student ID:** 2024791258
+- **Project Name:** Recipe Explorer
+- **Framework:** Flutter
+- **Flutter Version:** 3.47.3
 
-## Getting Started
+## Project Description
+Recipe Explorer is a Flutter mobile application for exploring meals and recipes.
 
-This project is a starting point for a Flutter application.
+## Main Features
+- Browse recipe categories.
+- Explore meals.
+- View meal details, including ingredients and instructions.
+- Search for meals.
+- Save favorite meals.
 
-A few resources to get you started if this is your first Flutter project:
+## Technologies Used
+- Flutter
+- Dart
+- REST API
+- Shared Preferences
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Installation and Running Instructions
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+1. Clone this repository:
+
+   `git clone https://github.com/hasbu07/mobile-app-final-2024791258.git`
+
+2. Open the project folder:
+
+   `cd mobile-app-final-2024791258`
+
+3. Install dependencies:
+
+   `flutter pub get`
+
+4. Run the application:
+
+   `flutter run`
+
+## Application Screenshots
+
+Screenshots will be added here:
+- Home Screen
+- Meal Details Screen
+- Favorites Screen
+
+## Project Repository
+
+https://github.com/hasbu07/mobile-app-final-2024791258
