@@ -17,6 +17,10 @@ Recipe Explorer is a Flutter mobile application for exploring meals and recipes.
 - Search for meals.
 - Save favorite meals.
 
+## Optional extension(Bonus)
+-A dark mode switch.
+-Pull-to-refresh on the list screens.
+
 ## Technologies Used
 - Flutter
 - Dart
@@ -50,7 +54,7 @@ Recipe Explorer is a Flutter mobile application for exploring meals and recipes.
 ![Search Screen](screenshots/search.png)
 
 ### Favorites Screen
-![Favorites Screen](screenshots/favourite.png)
+![Favorites Screen](screenshots/favorites.png)
 
 ## Project Repository
 
