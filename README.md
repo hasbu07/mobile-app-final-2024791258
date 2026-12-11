@@ -3,28 +3,36 @@
 ## Student Information
 - **Name:** Khatun Hasbun
 - **Student ID:** 2024791258
-- **Project Name:** Recipe Explorer
+- **App Name:** Recipe Explorer
 - **Framework:** Flutter
 - **Flutter Version:** 3.47.3
 
 ## Project Description
-Recipe Explorer is a Flutter mobile application for exploring meals and recipes.
+Recipe Explorer is a Flutter mobile application that allows users to browse recipes by category, search for meals, view recipe details, and save their favorite meals.
+
+Recipe data is retrieved from TheMealDB API.
 
 ## Main Features
 - Browse recipe categories.
-- Explore meals.
-- View meal details, including ingredients and instructions.
-- Search for meals.
-- Save favorite meals.
+- View meals in each category.
+- View meal details, including ingredients, measurements, and cooking instructions.
+- Search for meals by name.
+- Display a message when no search results are found.
+- Save and remove favorite meals.
+- Keep favorites saved after restarting the app.
+- Bottom navigation for Home, Search, and Favorites.
+- Loading indicators and error messages with a Retry button.
+- About dialog displaying my name, student ID, and photo.
 
-## Optional extension(Bonus)
--A dark mode switch.
--Pull-to-refresh on the list screens.
+## Optional Extensions (Bonus)
+- Dark mode switch.
+- Pull-to-refresh on the list screens.
 
 ## Technologies Used
 - Flutter
 - Dart
-- REST API
+- TheMealDB REST API
+- HTTP package
 - Shared Preferences
 
 ## Installation and Running Instructions
@@ -57,5 +65,4 @@ Recipe Explorer is a Flutter mobile application for exploring meals and recipes.
 ![Favorites Screen](screenshots/favorites.png)
 
 ## Project Repository
-
 https://github.com/hasbu07/mobile-app-final-2024791258
